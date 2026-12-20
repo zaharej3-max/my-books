@@ -1,0 +1,98 @@
+body {
+font-family: 'Roboto', sans-serif;
+background-color: #f4f6f8;
+}
+h1 {
+text-align: center;
+color: #fff;
+font-weight: 700;
+}
+h2 {
+text-align: center;
+color: #1a365d;
+font-weight: 700;
+border-bottom: 3px solid #2b6cb0;
+padding-bottom: 10px;
+}
+ol, ul {
+line-height: 1.6;
+padding: 15px 40px;
+border-radius: 8px;
+}
+img, table {
+max-width: 100%;
+background-color: #fff;
+border-radius: 8px;
+box-shadow: 5px;
+}
+a {
+color: #1a73e8;
+text-decoration: none;
+}
+
+a:hover {
+color: #0f4c9c;
+text-decoration: underline;
+}
+form {
+max-width: 500px;
+padding: 20px;
+background-color:#fff;
+border-radius: 8px;
+box-shadow: 5px
+}
+header, footer {
+background-color: #000000;
+color: white;
+padding: ;
+border-radius: 8px;
+}
+footer {
+text-align: center;
+}
+nav {
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+gap: 10px;
+background-color:#50C878
+}
+
+nav a {
+color: #fff;
+text-decoration: none;
+}
+main {
+display: flex;
+gap: 20px;
+align-items: flex-start;
+}
+
+.content {
+flex-grow: 3;
+flex-basis: 65%;
+background-color: #fff;
+padding: 20px;
+border-radius: 8px;
+}
+sidebar {
+flex-grow: 1;
+flex-basis: 30%;
+background-color: #f4f6f8;
+padding: 20px;
+border: 1px solid #d0d7de;
+border-radius: 8px;
+}
+gallery {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 15px;
+}
+
+badge {
+background-color: #ffe082;
+padding: 2px 6px;
+border-radius: 4px;
+font-weight: bold;
+}
